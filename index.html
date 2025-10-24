@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./CSS/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="title">Typing...</h1>
+      <input class="input" autocomplete="off" autofocus type="text" />
+      <div class="bottom">
+        <p class="score">
+          Score:
+          <span class="score-inner"> 00 </span>
+        </p>
+        <select class="select">
+          <option value="easy">Easy</option>
+          <option value="medium">Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+        <p class="time">
+          Time:
+          <span class="time-minute"> 00 </span>
+          :
+          <span class="time-secont"> 00 </span>
+        </p>
+      </div>
+    </div>
+
+    <div class="hidden overlay">
+      <div class="modal">
+        <h2>Vaqt tugadi</h2>
+
+        <p>
+          <span class="madal-score">Score: 0</span>
+        </p>
+        <button type="button">Restart</button>
+      </div>
+    </div>
+    <script src="./JS/main.js" type="module"></script>
+  </body>
+</html>
